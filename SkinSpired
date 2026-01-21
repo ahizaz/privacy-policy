@@ -1,0 +1,273 @@
+Privacy Policy for Skin Spired
+
+Last Updated: January 21, 2026
+
+Introduction
+
+Welcome to Skin Spired ("we," "our," or "us"). We are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application.
+
+By using Skin Spired, you agree to the collection and use of information in accordance with this policy.
+
+Information We Collect
+Personal Information
+
+We collect the following personal information that you provide to us:
+
+Name (First Name and Last Name)
+
+Email Address
+
+Age
+
+Gender
+
+Date of Birth
+
+Profile Picture (optional, if you choose to upload one)
+
+Authentication Data
+
+When you sign in to our app, we collect:
+
+Google Account Information (if you use Google Sign-In): email address, display name, profile picture, and Google ID
+
+Firebase Authentication Data: user ID (UID) and authentication tokens
+
+Session Tokens: to keep you logged in securely
+
+Health and Wellness Information
+
+To provide personalized skincare recommendations, we collect:
+
+Skin Type (e.g., Oily, Dry, Normal, Combination, Sensitive)
+
+Allergy Information and sensitivity levels
+
+Skin Concerns and conditions
+
+Progress Photos: photos you take or upload to track your skincare journey
+
+Survey Responses: answers to personalization questions
+
+Usage and Activity Data
+
+We collect information about how you use the app:
+
+Skincare Routines: products you add and their usage schedules
+
+Product Information: details about products in your routine
+
+Routine Completion: tracking your completed skincare steps
+
+Activity Logs: dates and times of routine completion
+
+Notification Interactions: whether you respond to reminders
+
+Device and Technical Information
+
+We automatically collect certain technical information:
+
+Device Token (FCM token) for push notifications
+
+App Version and device type
+
+Local Storage Data: cached information stored on your device for offline access
+
+Permissions We Request
+
+The app requires the following permissions:
+
+Camera: to take progress photos
+
+Photo Gallery: to select existing photos
+
+Storage: to save PDF reports and photos
+
+Notifications: to send routine reminders
+
+Granting permissions is optional, but some features may not work without them.
+
+How We Use Your Information
+
+We use the collected information for the following purposes:
+
+Primary Services
+
+Personalized Recommendations: to provide customized skincare advice based on your skin type and concerns
+
+Routine Management: to help you create, track, and manage your skincare routines
+
+Progress Tracking: to monitor your skincare journey with photos and charts
+
+Reminders: to send notifications about your scheduled routines
+
+App Improvement
+
+Service Enhancement: to understand how users interact with the app and improve functionality
+
+Bug Fixes: to identify and resolve technical issues
+
+New Features: to develop features that meet user needs
+
+Communication
+
+Account Updates: including critical information about your account
+
+Support: to respond to your questions and provide customer service
+
+How We Share Your Information
+
+We do not sell your personal information to third parties. We may share your information only in the following circumstances:
+
+Service Providers
+
+We use third-party services that may access your information:
+
+Firebase (Google): for authentication and push notifications
+
+Google Sign-In: for account authentication (if you choose this option)
+
+Backend Server (api.skinspired.cloud): to store and sync your data securely
+
+Legal Requirements
+
+We may disclose your information if required by law or in response to valid requests by public authorities.
+
+Business Transfers
+
+If we are involved in a merger, acquisition, or sale of assets, your information may be transferred. We will provide notice before your information is transferred and becomes subject to a different privacy policy.
+
+Data Storage and Security
+Where We Store Your Data
+
+Cloud Servers: Your data is stored securely on our backend servers (api.skinspired.cloud)
+
+Firebase: Authentication data is stored with Firebase (Google Cloud)
+
+Local Device: Some information is cached on your device for offline access using SharedPreferences
+
+Security Measures
+
+We implement industry-standard security measures to protect your information:
+
+Encryption: data is encrypted during transmission using HTTPS/TLS
+
+Secure Authentication: using Firebase Authentication with secure tokens
+
+Access Controls: limited access to personal data by authorized personnel only
+
+Regular Security Updates: we keep our systems updated with the latest security patches
+
+However, no method of transmission over the internet or electronic storage is 100% secure. While we strive to protect your personal information, we cannot guarantee absolute security.
+
+Data Retention
+
+We retain your personal information for as long as your account is active or as needed to provide you services. You may request deletion of your account and data at any time.
+
+Your Rights and Choices
+
+You have the following rights regarding your personal information:
+
+Access and Update
+
+View and update your personal information in the app settings
+
+Correct any inaccurate information
+
+Delete Your Data
+
+Request deletion of your account and all associated data
+
+Delete specific photos or routine information
+
+Opt-Out of Notifications
+
+Disable push notifications in app settings or device settings
+
+You will still receive critical account-related communications
+
+Revoke Permissions
+
+Revoke camera, gallery, or notification permissions through your device settings
+
+Note: this may limit app functionality
+
+Export Your Data
+
+Request a copy of your personal data by contacting us
+
+To exercise any of these rights, please contact us at the email address provided below.
+
+Third-Party Services
+
+Our app uses the following third-party services that have their own privacy policies:
+
+Firebase/Google Cloud: https://firebase.google.com/support/privacy
+
+Google Sign-In: https://policies.google.com/privacy
+
+We recommend reviewing their privacy policies to understand how they handle your data.
+
+Children's Privacy
+
+Skin Spired is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us, and we will delete such information from our systems.
+
+International Data Transfers
+
+Your information may be transferred to and maintained on servers located outside of your state, province, country, or other governmental jurisdiction where data protection laws may differ. By using the app, you consent to such transfers. We ensure that any international data transfers are subject to appropriate safeguards.
+
+Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. We will notify you of any changes by:
+
+Posting the new Privacy Policy in the app
+
+Updating the "Last Updated" date at the top of this policy
+
+Sending an in-app notification for significant changes
+
+Your continued use of the app after changes are posted constitutes your acceptance of the updated policy.
+
+California Privacy Rights (CCPA)
+
+If you are a California resident, you have additional rights under the California Consumer Privacy Act:
+
+Right to know what personal information is collected
+
+Right to know if personal information is sold or disclosed
+
+Right to opt-out of the sale of personal information (we do not sell your information)
+
+Right to request deletion of personal information
+
+Right to non-discrimination for exercising your rights
+
+European Privacy Rights (GDPR)
+
+If you are in the European Economic Area (EEA), you have rights under the General Data Protection Regulation:
+
+Right of access to your personal data
+
+Right to rectification of inaccurate data
+
+Right to erasure ("right to be forgotten")
+
+Right to restrict processing
+
+Right to data portability
+
+Right to object to processing
+
+Right to withdraw consent
+
+Contact Us
+
+If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:
+
+Email: dailyreminder@beskinspired.com
+
+App Name: Skin Spired
+
+Developer: Izaz Ahmed
+
+Response Time: We aim to respond to all inquiries within 48 hours.
